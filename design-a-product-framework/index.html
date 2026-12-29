@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="index,follow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How to structure a &#x27;Design a product for X&#x27; answer: a framework for aspiring PMs | Prepkul Blog</title><meta name="description" content="A five-step framework for product design questions, with a worked example aspiring PMs can practise.">
 <style>:root{--bg:#f6f5f1;--ink:#1c1b19;--muted:#6b6862;--line:#e3e0d8;--accent:#2f5d50;--accent-text:#ffffff;
 --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
@@ -6,20 +6,27 @@
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.7;font-size:17px}
 a{color:var(--accent)}
 header.site{border-bottom:1px solid var(--line);background:var(--bg)}
-header.site .wrap{max-width:720px;margin:0 auto;padding:18px 24px;display:flex;justify-content:space-between;align-items:center}
+header.site .wrap{max-width:720px;margin:0 auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 header.site .brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:18px}
-header.site .pm{font-size:14px;color:var(--muted);text-decoration:none}
+header.site .cta-small{background:var(--accent);color:var(--accent-text);text-decoration:none;padding:8px 14px;border-radius:8px;font-size:14px;font-weight:600}
 main{max-width:720px;margin:0 auto;padding:40px 24px 64px}
 h1{font-size:34px;line-height:1.2;margin:0 0 12px;letter-spacing:-0.01em}
 h2{font-size:22px;margin:40px 0 12px}
 h3{font-size:18px;margin:28px 0 8px}
 p,li{color:var(--ink)}
+.lead{font-size:19px;color:var(--muted);margin:0 0 28px}
 .meta{color:var(--muted);font-size:14px;margin-bottom:28px}
 .visual{margin:32px 0;background:#ffffff;border:1px solid var(--line);border-radius:12px;padding:12px}
 .visual img{display:block;width:100%;height:auto}
 .box{margin:40px 0;background:#ffffff;border:1px solid var(--line);border-radius:12px;padding:24px}
-.box h2{margin-top:0}
+.box h2{margin-top:0;font-size:20px}
+.box p{margin:0 0 16px;color:var(--muted)}
 .cta{display:inline-block;background:var(--accent);color:var(--accent-text);text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600}
+.card{display:block;text-decoration:none;color:var(--ink);background:#ffffff;border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin:0 0 16px}
+.card:hover{border-color:var(--accent)}
+.card h3{margin:0 0 6px;font-size:20px;color:var(--ink)}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.card .go{display:inline-block;margin-top:10px;color:var(--accent);font-weight:600;font-size:15px}
 footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer.site .wrap{max-width:720px;margin:0 auto;padding:24px}
 blockquote{margin:24px 0;padding-left:16px;border-left:3px solid var(--accent);color:var(--muted)}
@@ -28,16 +35,16 @@ ul,ol{padding-left:22px}</style>
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9741dd70394a472199ab99dbfd4b459a"}'></script>
 <!-- End Cloudflare Web Analytics --></head><body>
-<header class="site"><div class="wrap"><a class="brand" href="/blog/">Prepkul Blog</a><a class="pm" href="https://prepkul.com">PMGuru by Prepkul</a></div></header>
+<header class="site"><div class="wrap"><a class="brand" href="/">Prepkul Blog</a><a class="cta-small" href="https://prepkul.com">Practise on PMGuru &rarr;</a></div></header>
 <main><article><h1>How to structure a &#x27;Design a product for X&#x27; answer: a framework for aspiring PMs</h1><p class='meta'>By Yash Gandhi · 2026-12-29</p><p>Few PM interview questions catch first-time candidates like "Design a product for X." Most people start listing features. Interviewers want to see how you think before you design anything.</p>
 <p>Here is a five-step structure you can use in about five minutes, and then practise until it feels natural.</p>
 <h2>Step 1: Clarify</h2>
 <p>Ask who the product is for, what problem it solves, and what constraints apply. Clarifying questions show judgement. They also buy you time.</p>
 <p><em>Example question:</em> "Design a product to help first-time renters in Pune find flatmates."
 Good clarifiers: Who are the renters, and what is their budget? Is this an app, a website, or a feature inside an existing product? What does success look like in six months?</p>
-<div class="visual"><img src="/blog/visuals/01-design-a-product-framework/01-1-answer-path.svg" alt="Visual 1 for this post"></div><h2>Step 2: Pick one user segment</h2>
+<div class="visual"><img src="/visuals/01-design-a-product-framework/01-1-answer-path.svg" alt="Visual 1 for this post"></div><h2>Step 2: Pick one user segment</h2>
 <p>You can't design for everyone. Choose one segment and say why. For the flatmate example, you might pick young professionals relocating for work, because their urgency and budget are clearer than a student's.</p>
-<div class="visual"><img src="/blog/visuals/01-design-a-product-framework/01-2-good-vs-weak.svg" alt="Visual 2 for this post"></div><h2>Step 3: Map the pain</h2>
+<div class="visual"><img src="/visuals/01-design-a-product-framework/01-2-good-vs-weak.svg" alt="Visual 2 for this post"></div><h2>Step 3: Map the pain</h2>
 <p>Describe what happens today, step by step, as the user actually lives it. Don't describe the product you want to build. Describe the current journey and mark the points where the user loses time, money or trust.</p>
 <p>Walk through it from the user's side. For the flatmate example: they open a listings site, read a dozen posts, message five people, wait two days for replies, meet one stranger, and only then learn that the person keeps very different hours. Each of those moments is a candidate pain point. Name the two or three that hurt most.</p>
 <p><em>What good looks like:</em> two or three specific pains, each tied to a moment in the user's journey, with one sentence on why it matters.</p>
@@ -90,6 +97,6 @@ Good clarifiers: Who are the renters, and what is their budget? Is this an app, 
 </ul>
 <h2>Get the next article in your inbox</h2>
 <p>Free. Subscribe if you want more articles like this on PM and AI PM interviews, sent to your email.</p>
-<p><div class="box"><h2>Get the next article in your inbox</h2><iframe src="https://a7a220e9.sibforms.com/v2/serve/MUIFAHpdGR8JbY7deLlWehfYIkh0LS9-CHbGPPmHW36nTE9ezd1Iu7mjl8P-5tMmNba6wB28yIFU-6fAi1HIJHMk0rjEzExlhfzPHEBzZWg4lXa0I0AW4KvEzsbY1YxhHbtZXNjsifawUb2ffsv5Myh20I_s8EepA6XEwvOIRIIrRJ7GsbejeJVKC3adMUW3-6Ab6MPoTQBbzzes2w==" style="width:100%;height:260px;border:0" loading="lazy" title="Prepkul Blog signup"></iframe></div></p></article></main>
+<p><div class="box"><h2>Get the next article in your inbox</h2><iframe src="https://a7a220e9.sibforms.com/v2/serve/MUIFAHpdGR8JbY7deLlWehfYIkh0LS9-CHbGPPmHW36nTE9ezd1Iu7mjl8P-5tMmNba6wB28yIFU-6fAi1HIJHMk0rjEzExlhfzPHEBzZWg4lXa0I0AW4KvEzsbY1YxhHbtZXNjsifawUb2ffsv5Myh20I_s8EepA6XEwvOIRIIrRJ7GsbejeJVKC3adMUW3-6Ab6MPoTQBbzzes2w==" style="width:100%;height:260px;border:0" loading="lazy" title="Prepkul Blog signup"></iframe></div></p><div class="box"><h2>Practise what you just read</h2><p>PMGuru by Prepkul is where you practise PM interview questions, one step at a time.</p><a class="cta" href="https://prepkul.com">Go to PMGuru on prepkul.com</a></div></article></main>
 <footer class="site"><div class="wrap">Prepkul Blog · articles for aspiring PMs · <a href="https://prepkul.com">prepkul.com</a></div></footer>
 </body></html>
